@@ -7,6 +7,8 @@ nav_order: 50
 
 # Organisationsschema
 
+Första dagen på ett nytt ställe: vem är chef, vem fixar passerkortet och vem vågar man fråga? Ett schema tar dig en bra bit på vägen.
+
 ## Grundidén
 
 Ett **organisationsschema** visar hur en organisation är uppbyggd: vilka roller som finns, och **vem som rapporterar till vem**. Det klassiska schemat är ett träd med den högsta chefen överst. Varje linje nedåt betyder "är chef över" — och därmed vem som sätter lön, godkänner semester och har personalansvar.
@@ -169,3 +171,5 @@ Rita organisationsschemat för er utbildning: utbildningsledare, lärare/utbilda
 | Stabsfunktion | Stöd vid sidan av linjen, t.ex. HR |
 | Matrisorganisation | Linjechef + projekt — streckade linjer |
 | Scrum-team | Tre roller på samma nivå, inte en hierarki |
+
+Och vet du inte vem du ska fråga, så fråga ändå. Någon pekar dig rätt.

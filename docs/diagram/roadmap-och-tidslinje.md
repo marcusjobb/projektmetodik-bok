@@ -7,6 +7,8 @@ nav_order: 40
 
 # Roadmap och tidslinje
 
+"När är det klart?" Den frågan kommer, det lovar jag. Här är tre sätt att svara utan att behöva spå i kaffesump.
+
 ## Grundidén
 
 Tre diagram svarar på frågan *"när händer vad?"* — med olika upplösning:
@@ -171,6 +173,8 @@ Men det finns lägen där de möts:
 - **Milstolpe med längd.** "Testning" är en aktivitet (stapel). "Testning klar" är en milstolpe (romb).
 - **Roadmap som löfte.** Skriv tydligt på roadmapen att den visar *nuvarande plan*. Uppdatera den efter varje sprint review.
 - **Rita och aldrig uppdatera.** En plan som inte följs upp är värdelös. Flytta idag-linjen varje vecka och se vad som ligger efter.
+
+Tänk på att en plan som ändras inte är en dålig plan. Den är en plan som någon faktiskt tittar på.
 
 ## Mall att kopiera
 

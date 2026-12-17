@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Agilt & Scrum
 
-Utan att kolla:
+Utan att kolla! Gissa hellre än att hoppa över, här sitter ingen med rödpenna :-)
 
 1. Vad är skillnaden mellan Sprint Review och Retrospektiv?
 
@@ -53,3 +53,5 @@ Kanban. Scrum bygger på tidsboxade sprintar (1–4 veckor); Kanban är ett kont
 Product Owner. Den prioriteras utifrån affärsvärde och kundbehov, och Product Owner är den som svarar på varför och i vilken ordning saker byggs.
 
 </details>
+
+Hur gick det? Missade du någon så är det bara att bläddra tillbaka, det är inget prov.

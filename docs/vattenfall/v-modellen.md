@@ -7,6 +7,8 @@ nav_order: 20
 
 # V-modellen
 
+Hur vet vi att det vi byggde är det vi lovade? V-modellen ställer den frågan redan innan första kodraden.
+
 ## Grundidén
 
 V-modellen är en variant av vattenfallsmodellen som gör en sak annorlunda: varje utvecklingsfas kopplas explicit till en motsvarande testfas. Ritad ger det formen av ett V — därav namnet.
@@ -47,3 +49,5 @@ V-modellen löser inte vattenfallets grundproblem (sen upptäckt av fel, svårt 
 ## Var används den?
 
 V-modellen är vanlig i branscher med höga krav på spårbarhet och verifiering — inbyggda system, medicinteknik, flyg- och fordonsindustri — där varje krav måste kunna knytas till ett specifikt test som bevisar att det är uppfyllt.
+
+Det tipset kan du ta med dig även om ni kör agilt: fundera på hur något ska testas redan när ni skriver kravet.

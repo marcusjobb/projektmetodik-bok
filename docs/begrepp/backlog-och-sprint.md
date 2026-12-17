@@ -7,6 +7,8 @@ nav_order: 10
 
 # Backlog och Sprint
 
+Tänk dig två listor: en stor med allt ni drömmer om, och en liten med det ni lovar att göra nu. Det är hela hemligheten.
+
 ## Produktbacklog
 
 En prioriterad lista över **allt** som återstår att göra i ett projekt — nya funktioner, buggar, tekniska förbättringar. Den ägs av Product Owner och är aldrig "klar": den växer och omprioriteras kontinuerligt i takt med att teamet och kunden lär sig mer.
@@ -30,3 +32,5 @@ Ett kort dagligt möte (~15 minuter) där teamet synkroniserar sig kring Sprint 
 ## Varför låsa Sprint Backlog?
 
 Om nya krav ständigt får plockas in mitt i sprinten blir det omöjligt att veta vad som faktiskt kommer levereras vid sprintens slut — teamet jagar ett rörligt mål. Genom att låsa sprint backlog vet alla exakt vad som ska hinnas med, och nya idéer får vänta till nästa planering istället för att störa den pågående.
+
+Glöm inte: en ny idé mitt i sprinten är inte dum, den får bara vänta på sin tur.

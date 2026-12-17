@@ -15,3 +15,5 @@ Agilt arbetssätt bygger på korta iterationer, kontinuerlig feedback och förä
 | Kanban | Visualisera arbetsflödet på en tavla |
 | Roller | Scrum Master, Product Owner |
 | MoSCoW | Prioritera krav — Must, Should, Could, Won't |
+
+Har du aldrig jobbat så här förut? Ingen fara, börja med Scrum-sidan så faller resten på plats efter hand.

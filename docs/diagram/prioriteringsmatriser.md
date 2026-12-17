@@ -7,6 +7,8 @@ nav_order: 100
 
 # Prioriteringsmatriser
 
+Fyrtio saker på listan och fredagen närmar sig. Ingen panik, vi sorterar dem i fyra rutor.
+
 ## Grundidén
 
 När listan med saker att göra är längre än tiden räcker till måste någon välja. En **prioriteringsmatris** gör valet synligt: varje uppgift placeras i ett av fyra fält utifrån två frågor. Här finns de två vanligaste:
@@ -159,6 +161,8 @@ Samma uppgifter i en **Eisenhowermatris** för Product Owner sista veckan före 
 |---|---|---|
 | **Viktigt** | **Gör nu:** Fixa buggen där dubbelbokningar går igenom | **Planera:** Skriv tester för bokningslogiken |
 | **Inte viktigt** | **Delegera:** Ta skärmdumpar till demon (någon i teamet) | **Eliminera:** Byta färg på knapparna |
+
+La du märke till att chatten ströks? Det kan svida lite att säga nej till en rolig funktion, men det köper tid till det som behövs.
 
 ## Mall att kopiera
 

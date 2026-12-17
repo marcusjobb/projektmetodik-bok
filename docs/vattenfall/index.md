@@ -13,3 +13,5 @@ Innan agila metoder blev standard planerades de flesta projekt enligt vattenfall
 |------|---------|
 | Vattenfallsmodellen | Faserna, styrkor och svagheter |
 | V-modellen | Vattenfall med test kopplat till varje fas |
+
+Vi tittar på den gamla modellen utan att himla med ögonen. Den har lärt oss mycket.

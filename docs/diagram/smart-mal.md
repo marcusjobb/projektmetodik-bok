@@ -7,6 +7,8 @@ nav_order: 120
 
 # SMART-mål
 
+"I år ska jag börja träna." Hmm, hur gick det förra gången? Då gör vi målet lite smartare.
+
 ## Grundidén
 
 "Vi ska bli bättre på testning." Låter bra — men när är ni klara? Hur vet ni att det gick? Ett **SMART-mål** är ett mål som klarar fem kontrollfrågor, en per bokstav:
@@ -105,6 +107,8 @@ Handlingssteg:
 3. Bestäm vad API:t ska göra senast nästa fredag (förslag: ett API för ett eget bokningssystem).
 
 **Samma sak för ett team.** Ett sprintmål som "jobba mer med tester" blir: *"Vid sprintens slut (12 april) har bokningslogiken minst 80 % testtäckning, och alla nya pull requests har minst ett test."*
+
+Tänk på att ett litet mål som blir av är värt mer än ett jättemål som bara ser fint ut.
 
 ## Mall att kopiera
 

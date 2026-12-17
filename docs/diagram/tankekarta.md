@@ -7,6 +7,8 @@ nav_order: 80
 
 # Tankekarta
 
+Står det helt stilla i huvudet? Skriv ett ord i mitten på ett papper. Bara ett. Resten brukar komma av sig självt.
+
 ## Grundidén
 
 En tankekarta — på engelska *mind map* eller *spider diagram* (spindeldiagram) — börjar med **ett ämne i mitten**. Från mitten växer **grenar** ut, en för varje stort område, och från grenarna växer mindre **undergrenar** med nyckelord. Resultatet ser ut som en spindel eller ett träd sett uppifrån.
@@ -157,3 +159,5 @@ Gör en tankekarta med ditt nästa projekt i mitten. Använd minst fem huvudgren
 | Huvudgren | Ett stort område |
 | Undergren + nyckelord | Detaljerna, med så få ord som möjligt |
 | Korslänk | Streckad pil mellan idéer som hänger ihop |
+
+Blev kartan kladdig? Perfekt, då har den använts. Städa får ni göra sen.

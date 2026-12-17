@@ -7,6 +7,8 @@ nav_order: 30
 
 # Test-pyramiden
 
+Hur många tester ska vi skriva, och av vilken sort? Svaret ryms i en triangel.
+
 ## Grundidén
 
 En modell för hur testerna i ett projekt bör fördelas mellan olika nivåer — flest tester längst ner, färst längst upp.
@@ -36,3 +38,5 @@ Ett team som mest skriver end-to-end-tester och få enhetstester har byggt en **
 ## Kopplingen till agilt arbete
 
 I ett team som levererar varje sprint (se [Scrum](../agilt/scrum.md)) måste testsviten kunna köras snabbt och pålitligt, ofta flera gånger om dagen i en CI/CD-pipeline. En sund test-pyramid är en förutsättning för att korta leveranscykler faktiskt ska fungera i praktiken — utan den blir varje sprint bromsad av en långsam, skör testkörning.
+
+Börja med ett enda enhetstest om du inte har några alls. Ett är oändligt mycket mer än noll (matten håller, jag har kollat) :-)

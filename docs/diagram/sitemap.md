@@ -7,6 +7,8 @@ nav_order: 30
 
 # Sitemap
 
+Ingen ritar ett hus genom att börja med gardinerna, eller hur? Vi börjar med att se vilka rum som behövs.
+
 ## Grundidén
 
 En **sitemap** — webbplatskarta — är ett träd över alla sidor i en webbplats eller app. Startsidan överst, sektionerna under, och sidorna i varje sektion under dem. Den svarar på två frågor: *vilka sidor behövs?* och *hur hittar man dit?*
@@ -168,3 +170,5 @@ Rita en sitemap för er skolas webbplats som den ser ut idag. Hur många nivåer
 | Delad sida | Länkas från alla sidor, t.ex. sidfoten |
 | Hänglås | Kräver inloggning |
 | MVP-markering | Vilka sidor måste finnas i första leveransen |
+
+Glöm inte "glömt lösenord"-sidan. Ja, den heter så, och ja, den glöms bort :-)

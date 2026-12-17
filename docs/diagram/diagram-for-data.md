@@ -7,6 +7,8 @@ nav_order: 60
 
 # Diagram för data
 
+En tabell med 40 siffror får de flesta att nicka artigt. En bild av samma siffror får dem att ställa frågor. Vi vill ha frågorna!
+
 ## Grundidén
 
 Ett datadiagram (en *graf*) gör siffror till en bild, så att mönster syns utan att man läser varje värde. Valet av diagramtyp avgör vilket mönster som syns:
@@ -221,6 +223,8 @@ Till höger är A 19 %, B 18 %, C 17 %, D 16 %, E och F 15 % var. Det går inte 
 - någon föreslår 3D-effekt. En lutad cirkel gör de främre bitarna större än de är.
 
 Är du osäker: välj ett stapeldiagram. Det är nästan aldrig fel.
+
+La du märke till att varje exempel börjar med en fråga och inte med ett diagram? Gör likadant.
 
 ## När ska du välja vilket?
 

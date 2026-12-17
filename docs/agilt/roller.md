@@ -7,6 +7,8 @@ nav_order: 30
 
 # Roller i ett agilt team
 
+Vem bestämmer vad? Det är en av de vanligaste frågorna när ett team är nytt, så vi reder ut det på en gång.
+
 ## Scrum Master
 
 Faciliterar Scrum-processen — håller i ceremonier (Sprint Planning, Daily Scrum, Sprint Review, Retrospektiv) och undanröjer praktiska hinder för teamet, till exempel om de väntar på tillgång till en server eller svar från en annan avdelning.
@@ -22,6 +24,8 @@ En bra Product Owner är tillgänglig för teamet under sprinten — inte bara v
 ## Utvecklingsteamet
 
 Bygger produkten och är **självorganiserande** — teamet bestämmer själva hur arbetet fördelas och hur det tekniskt löses. Ingen enskild teammedlem "äger" en specifik uppgift ensam; teamet som helhet ansvarar för sprintens leverans.
+
+Tänk på att en roll är en hatt, inte en rang. Ingen i teamet står över de andra.
 
 ## Angränsande roller (utanför själva Scrum-teamet)
 

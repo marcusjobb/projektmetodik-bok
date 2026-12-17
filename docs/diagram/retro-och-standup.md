@@ -7,6 +7,8 @@ nav_order: 130
 
 # Retro- och standup-tavlor
 
+Har du suttit på ett möte där alla pratade och ingen visste vad som bestämdes? En tavla med tydliga kolumner botar det mesta.
+
 ## Grundidén
 
 Retrospektiven och daily standup är två av de möten som ingår i Scrum — vad de är och varför de finns står i [Scrum](../agilt/scrum.md). Den här sidan handlar om **tavlan**: kolumnerna ni ritar upp på whiteboarden eller i ett digitalt verktyg, och lapparna som hamnar i dem.
@@ -112,6 +114,8 @@ Standup-tavlan har en rad per person och tre kolumner. Den sitter uppe hela spri
 | **Rad per person** | En vågrät rad | Alla svarar på samma tre frågor — ingen hoppas över |
 
 Det viktiga på tavlan är den röda lappen. Jonas kan inte koppla mot betal-API:t förrän någon skaffat en nyckel. Hindret **löses inte på standupen** — det noteras, och den som kan hjälpa (oftast Scrum Master eller Product Owner) tar det med Jonas direkt efteråt.
+
+Glöm inte att det är helt okej att ha ett hinder. Den röda lappen är inget misslyckande, den är en hjälpsignal.
 
 ## Mall att kopiera
 

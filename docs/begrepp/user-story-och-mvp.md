@@ -7,6 +7,8 @@ nav_order: 20
 
 # User story och MVP
 
+"Gör en app för bokningar." Jaha... åt vem, och varför? Här är två verktyg som tvingar fram svaret.
+
 ## User story
 
 En kort beskrivning av en funktion ur **användarens perspektiv** — inte en teknisk kravspecifikation. Standardformen:
@@ -37,6 +39,8 @@ Klassiskt exempel: om målet är en bil, är en MVP inte "halva en bil" (oduglig
 - Du vet om idén faktiskt löser ett problem **innan** du investerat allt
 - Riktiga användare ger feedback som ingen intern diskussion kan ersätta
 - Om idén var fel, har du bara förlorat tiden det tog att bygga MVP:n — inte hela projektet
+
+Tänk på att en MVP får vara liten, men den får inte vara trasig. En skateboard med tre hjul hjälper ingen.
 
 ## Hur hänger de ihop?
 

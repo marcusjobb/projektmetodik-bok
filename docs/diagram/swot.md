@@ -7,6 +7,8 @@ nav_order: 90
 
 # SWOT-analys
 
+Innan vi lovar något tar vi en ärlig titt i spegeln och en ut genom fönstret. Fyra rutor räcker.
+
 ## Grundidén
 
 SWOT är en fyrfältare som hjälper ett team att se sitt läge ärligt. Namnet är bokstäverna i de fyra rutorna:
@@ -164,3 +166,5 @@ Gör en SWOT för ert nuvarande eller nästa grupprojekt med minst tre punkter i
 | Extern | I omvärlden — ni styr inte över det (O, T) |
 | Hjälpsam / skadlig | Hjälper eller stjälper målet |
 | Slutsatser och åtgärder | Det ni gör med analysen — glöm aldrig dem |
+
+Vad har vi lärt oss? Rutorna är halva jobbet. Vad ni *gör* med dem är den andra halvan.

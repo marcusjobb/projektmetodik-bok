@@ -7,6 +7,8 @@ nav_order: 20
 
 # Kundresa
 
+Tänk dig att du är användaren, klockan är kvart i åtta och du vill bara boka ett rum. Hur känns det? Det är precis det vi ska rita.
+
 ## Grundidén
 
 En **kundresa** — på engelska *user journey map* eller *customer journey map* — beskriver en användares väg genom er tjänst **ur användarens perspektiv**. Inte hur systemet fungerar, utan vad hon gör, var hon möter er, och hur hon *känner sig* på vägen.
@@ -132,6 +134,8 @@ Så här läser teamet kartan:
 - **En persona för alla.** "Användaren, 18–65 år" hjälper ingen. Gör hellre två kartor för två olika personor.
 - **Bara glada toppar.** Om kurvan aldrig går under mittlinjen har ni inte letat tillräckligt.
 - **Kartan blir en tavla på väggen.** Varje smärtpunkt ska leda till en möjlighet — och de viktigaste ska in i backlogen.
+
+Tänk på att det är Saras resa, inte er. Överraskar kurvan er? Grymt, då har ni lärt er något.
 
 ## Mall att kopiera
 

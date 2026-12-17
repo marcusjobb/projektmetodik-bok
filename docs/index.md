@@ -11,7 +11,7 @@ has_children: true
 {: .important }
 **Det här är inte en kurs.** Det är ett uppslagsverk. Du förväntas inte läsa det från början till slut — du använder det när du glömt vad en Sprint Review är, när du undrar vad skillnaden mellan Scrum och Kanban egentligen är, eller när du ska förklara något för en kund.
 
-Hitta det du söker, förstå det, gå tillbaka till teamet.
+Hitta det du söker, förstå det, gå tillbaka till teamet. Och har du glömt samma sak för tredje gången? Lugnt, det är precis därför boken finns :-)
 
 ---
 

@@ -7,6 +7,8 @@ nav_order: 40
 
 # MoSCoW
 
+"Allt är viktigt!" Känner du igen den? MoSCoW är sättet att vänligt men bestämt säga: nja, inte riktigt allt.
+
 ## Grundidén
 
 I varje projekt finns det fler saker att göra än tid att göra dem. MoSCoW-metoden tvingar teamet att svara på en enkel fråga för varje krav:
@@ -105,7 +107,7 @@ Ta tio krav för ett system ni kan (eller hittar på) och kör en MoSCoW-session
 3. Jämför. Var hamnade ni olika? Diskutera varför.
 4. Kom överens om en gemensam lista.
 
-Målet är inte att listan ska bli perfekt — det är att meningsskiljaktigheten ska synas.
+Målet är inte att listan ska bli perfekt — det är att meningsskiljaktigheten ska synas. Blir det lite diskussion? Grymt, då gör övningen sitt jobb.
 
 ## TL;DR
 

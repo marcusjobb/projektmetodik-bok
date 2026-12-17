@@ -7,6 +7,8 @@ nav_order: 10
 
 # BPMN och simbanor
 
+"Vem hade bollen?" Har ett ärende någonsin försvunnit mellan två personer hos er? Då ska vi rita upp var det hände.
+
 ## Grundidén
 
 En processkarta visar **hur ett arbete flyttar sig mellan människor**. Varje roll får en egen *simbana* — en rad i diagrammet, som en bana i en simhall — och stegen ritas i den bana där de görs. När en pil korsar en banlinje lämnas arbetet över till någon annan, och det är oftast där det går fel: ärenden blir liggande, information tappas bort, ingen vet vems tur det är.
@@ -22,6 +24,8 @@ Det finns två nivåer:
 - **Hitta flaskhalsar och överlämningar** — varje pil mellan två banor är en risk för väntan
 - **Förklara en process för en ny kollega** eller för kunden
 - **Specificera ett system** — vilka steg ska appen sköta, och vilka gör en människa?
+
+Ser BPMN lurig ut? Den är mest ovan. Börja med banor och rutor, resten kan du plocka in när du behöver det.
 
 ## Delarna och vad de heter
 
@@ -232,3 +236,5 @@ Rita ett simbanediagram för hur er grupp lämnar in en projektuppgift: från at
 | Cirklar | Händelser: start (tunn), mellan (dubbel), slut (tjock) |
 | Romb | Gateway: X = en väg, + = alla vägar samtidigt |
 | Heldragen / streckad pil | Inom poolen / mellan pooler |
+
+Vad har vi lärt oss? Håll koll på pilarna som byter bana, det är där ärendena brukar gå vilse.

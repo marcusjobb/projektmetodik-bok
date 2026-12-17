@@ -7,6 +7,8 @@ nav_order: 20
 
 # Kanban
 
+Har du en lista med tolv påbörjade saker och noll klara? Då är den här sidan för dig. Tänk dig en vägg med lappar som bara får flytta åt ett håll.
+
 ## Grundidén
 
 Kanban är, till skillnad från Scrum, inte tidsboxat i sprintar. Istället visualiserar man arbetsflödet på en tavla med kolumner — och begränsar hur mycket som får vara i varje kolumn samtidigt.
@@ -23,6 +25,8 @@ En uppgift (ett **kort**) flyttas från vänster till höger allteftersom arbete
 ## Varför en WIP-gräns?
 
 Utan en gräns på hur många uppgifter som får vara "Pågår" samtidigt, börjar folk på fler saker än de hinner slutföra — allt blir halvfärdigt samtidigt, ingenting blir klart. En WIP-gräns tvingar teamet att slutföra innan de börjar på nytt, vilket i praktiken gör att saker blir klara *snabbare* i genomsnitt, inte långsammare.
+
+Det låter bakvänt, eller hur? Gör mindre samtidigt och få mer gjort. Men prova, det funkar.
 
 ## Kanban vs Scrum
 

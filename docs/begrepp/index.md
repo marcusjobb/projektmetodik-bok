@@ -14,3 +14,5 @@ Byggstenarna som används oavsett om teamet kör Scrum, Kanban eller något eget
 | Backlog och Sprint | Produktbacklog, Sprint Backlog, Daily Scrum |
 | User story och MVP | Hur krav skrivs, minsta gångbara produkt |
 | Test-pyramiden | Hur testerna i ett projekt bör fördelas |
+
+Orden kan kännas många i början. Du behöver inte kunna alla i dag, slå upp dem när de dyker upp.

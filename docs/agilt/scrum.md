@@ -7,6 +7,8 @@ nav_order: 10
 
 # Scrum
 
+Har du någonsin byggt något i flera veckor och sen fått höra "det var inte så jag menade"? Aj. Det är precis den smällen Scrum vill göra mindre.
+
 ## Problemet Scrum löser
 
 Ett traditionellt projekt planeras i förväg — hela vägen till leverans. Problemet: kraven ändras, kunden vet inte exakt vad de vill ha förrän de ser något, och en sex månader lång plan som visar sig fel efter vecka två är dyrt att rätta till.
@@ -26,6 +28,8 @@ flowchart LR
 ```
 
 Cykeln upprepas sprint efter sprint tills produkten är klar — eller tills man bestämmer att det som finns räcker.
+
+La du märke till att planeringen finns med i varje varv? Vi slutar inte planera, vi planerar lite i taget.
 
 ## De tre rollerna
 
@@ -66,3 +70,5 @@ Se [Backlog och Sprint](../begrepp/backlog-och-sprint.md) för en djupare genomg
 ## Varför inte bara jobba på utan struktur?
 
 Utan sprintar och tydliga roller blir det lätt otydligt vem som bestämmer vad, vad "klart" betyder, och hur ofta man stämmer av med kunden. Scrums styrka är att den ger en *förutsägbar rytm* — alla vet när nästa avstämning kommer, utan att behöva planera hela projektet i detalj från start.
+
+Glöm inte retrospektiven när det blir stressigt. Det är oftast den som ryker först, och det är den som gör nästa sprint bättre.

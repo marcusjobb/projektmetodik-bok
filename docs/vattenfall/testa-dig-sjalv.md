@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Vattenfallsmodellen
 
-Utan att kolla:
+Tre frågor, ingen kika i förväg:
 
 1. Vad är den största svagheten med vattenfallsmodellen i mjukvaruprojekt?
 
@@ -35,3 +35,5 @@ Varje utvecklingsfas kopplas explicit till en motsvarande testfas, planerad samt
 När kraven verkligen är stabila och inte förväntas ändras, och när regelverket kräver detaljerad dokumentation i förväg — t.ex. vissa reglerade branscher som medicinteknik eller flygsäkerhet.
 
 </details>
+
+Alla tre? Snyggt! Då vet du varför vi inte bara häller allt i vattenfallet och hoppas.

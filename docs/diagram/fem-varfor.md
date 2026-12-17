@@ -7,6 +7,8 @@ nav_order: 110
 
 # 5 varför
 
+Har du haft en fyraåring i närheten? "Varför? Men varför då?" Precis så, fast med kaffe och whiteboard.
+
 ## Grundidén
 
 När något har gått fel är det lätt att laga symptomet och gå vidare. **5 varför** (*5 Whys*) tvingar teamet att gräva djupare: ni skriver ner problemet och frågar *varför hände det?* Svaret blir nästa fråga: *och varför hände det?* Efter ungefär fem varv brukar ni ha nått **rotorsaken** — det som faktiskt måste ändras för att problemet inte ska komma tillbaka.
@@ -109,6 +111,8 @@ Lägg märke till vad teamet *inte* skrev: "Ali glömde standardvärdet". Det ä
 
 > Använd **anonymiserad** data i testmiljön — riktiga kunduppgifter hör inte hemma där.
 
+Och gick deployen åt skogen en fredag? Oh noes! Lugnt, vi löser det, och sen tar vi reda på varför.
+
 ## Fiskbensdiagrammet — när orsakerna är flera
 
 5 varför följer **en** kedja. Ibland har ett problem flera orsaker som samverkar, och då riskerar ni att bara hitta en av dem. Då passar ett **fiskbensdiagram** (även kallat **Ishikawadiagram**, efter Kaoru Ishikawa) bättre. Problemet sitter i huvudet, och varje ben är en kategori av möjliga orsaker.
@@ -201,3 +205,5 @@ Tänk på ett problem från ett projekt ni gjort — en missad deadline, en bugg
 | Rotorsak | Den djupaste orsaken som går att åtgärda |
 | Åtgärder | Vem gör vad, när — oftast en ändring i processen |
 | Fiskbensdiagram (Ishikawa) | Alternativ när orsakerna är flera: huvud = problem, ryggrad, ben = kategorier |
+
+Vad har vi lärt oss? Fråga en gång till, och skyll aldrig på Ali.

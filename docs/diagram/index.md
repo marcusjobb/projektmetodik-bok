@@ -61,6 +61,8 @@ Börja med frågan: **vad behöver vi förstå just nu?**
 | Följa upp och visa siffror | [Diagram för data](diagram-for-data) | Burndown, velocity, rapport till kund |
 | Reflektera och synka i teamet | [Retro och standup](retro-och-standup) | Varje sprint, varje dag |
 
+Ser listan lång ut? Du behöver inte alla. Ta en fråga, välj ett verktyg, rita.
+
 ## Tre tumregler
 
 1. **Rita tillsammans.** Ett diagram som teamet har ritat ihop vid en whiteboard är värt mer än ett snyggt som en person gjort ensam.

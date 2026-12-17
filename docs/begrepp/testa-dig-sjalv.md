@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Begrepp & artefakter
 
-Utan att kolla:
+Utan att kolla, på ett ungefär räcker gott:
 
 1. Vad är skillnaden mellan produktbacklog och Sprint Backlog?
 
@@ -44,3 +44,5 @@ Något annat — en MVP är den minsta versionen som faktiskt är **användbar**
 Enhetstester är snabba, billiga och pekar exakt på var felet är. End-to-end-tester är långsamma och lätta att göra sköra — för många av dem gör hela testsviten trög och opålitlig.
 
 </details>
+
+Svarade du skateboard på trean? Snyggt jobbat!

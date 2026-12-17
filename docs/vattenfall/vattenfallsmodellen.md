@@ -7,6 +7,8 @@ nav_order: 10
 
 # Vattenfallsmodellen (Waterfall)
 
+Tänk dig ett husbygge: grunden gjuts före väggarna, och ingen vill flytta köket när taket ligger på. Så tänker vattenfallet om mjukvara också.
+
 ## Grundidén
 
 Projektet delas in i sekventiella faser. Varje fas slutförs helt — med godkännande — innan nästa påbörjas. Det finns ingen återgång utan att formellt backa ett steg.
@@ -48,3 +50,5 @@ Namnet kommer från bilden: som ett vattenfall rinner arbetet bara nedåt, ett s
 Vattenfallsmodellens största problem i mjukvaruprojekt är att **krav nästan alltid ändras** under projektets gång — kunden förstår vad de egentligen vill ha först när de ser något fungera. Agila metoder (se [Agilt & Scrum](../agilt/index.md)) löser det genom att leverera något testbart var eller varannan vecka istället för en gång i slutet.
 
 Vattenfall är inte "fel" — det är rätt verktyg när kraven verkligen är stabila och regelverket kräver detaljerad dokumentation i förväg. Problemet uppstår när man använder vattenfall för projekt där kraven i praktiken *inte* är stabila.
+
+Vad har vi lärt oss? Fråga alltid hur säkra kraven är innan ni väljer metod. Säger kunden "de ändras aldrig", så le vänligt och fråga en gång till.

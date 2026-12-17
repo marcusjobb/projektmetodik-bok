@@ -7,6 +7,8 @@ nav_order: 70
 
 # Venndiagram
 
+Cirklar som krockar, från matten till mötesrummet. Frågan är enkel: vad hamnar i mitten?
+
 ## Grundidén
 
 Ett Venndiagram ritar varje grupp av saker som en **cirkel**. Där cirklarna överlappar finns det som hör till *båda*; där de inte överlappar finns det som är unikt för en grupp. Det är ett av de snabbaste sätten att svara på frågan **"vad har de här gemensamt — och vad skiljer dem åt?"**
@@ -146,3 +148,5 @@ Rita ett Venndiagram med tre cirklar för ditt eget nästa projekt: *vad använd
 | Snitt (∩) | Överlappet — finns i båda |
 | Union (∪) | Allt i någon av cirklarna |
 | Universum | Ramen — allt vi pratar om |
+
+Hamnade ingenting i mitten? Lugnt, det är bättre att upptäcka det nu än i vecka sju.
