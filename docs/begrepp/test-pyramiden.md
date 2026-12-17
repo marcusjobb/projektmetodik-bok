@@ -27,7 +27,7 @@ flowchart TD
 | Integrationstest | Sekunder | Medel | Fel i hur komponenter samverkar (databas, API) |
 | End-to-end-test | Minuter | Hög | Fel i hela användarflödet, men trögt och skört |
 
-End-to-end-tester är värdefulla — de testar det användaren faktiskt upplever — men de är långsamma att köra och lätta att göra skira (ett litet UI-ändring kan krascha ett test som inte har med logiken att göra). Bygger man för många av dem blir testsviten trög och opålitlig.
+End-to-end-tester är värdefulla — de testar det användaren faktiskt upplever — men de är långsamma att köra och lätta att göra sköra (en liten UI-ändring kan krascha ett test som inte har med logiken att göra). Bygger man för många av dem blir testsviten trög och opålitlig.
 
 ## Den omvända pyramiden — ett varningstecken
 

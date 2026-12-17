@@ -41,6 +41,6 @@ Något annat — en MVP är den minsta versionen som faktiskt är **användbar**
 <details markdown="block">
 <summary>Visa svar</summary>
 
-Enhetstester är snabba, billiga och pekar exakt på var felet är. End-to-end-tester är långsamma och lätta att göra skira — för många av dem gör hela testsviten trög och opålitlig.
+Enhetstester är snabba, billiga och pekar exakt på var felet är. End-to-end-tester är långsamma och lätta att göra sköra — för många av dem gör hela testsviten trög och opålitlig.
 
 </details>
