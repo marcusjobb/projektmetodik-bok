@@ -23,6 +23,7 @@ Hitta det du söker, förstå det, gå tillbaka till teamet. Och har du glömt s
 | Vattenfallsmodellen | Traditionell projektstyrning, V-modellen |
 | Begrepp & artefakter | Backlog, user stories, MVP, test-pyramiden |
 | Diagram & analysverktyg | Processkartor, tidsplaner, SWOT, prioriteringsmatriser, 5 Varför, grafer |
+| Verktyg | Anteckningar, Miro, Goblin Tools, Slack och Discord |
 | Ordlista | Alla termer samlade för snabbslagning |
 
 Använd sökfunktionen (överst till höger) eller menyn till vänster.
