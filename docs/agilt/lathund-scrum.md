@@ -129,8 +129,8 @@ En bra story uppfyller INVEST:
 **Acceptanskriterier**
 
 - Given en registrerad användare
-  När jag skickar rätt uppgifter
-  Då får jag en token och status 200
+  When jag skickar rätt uppgifter
+  Then får jag en token och status 200
 
 **Story points:** 5
 ```
